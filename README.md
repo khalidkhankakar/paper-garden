@@ -9,7 +9,13 @@ This repository features two original template projects: **ReadingGarden** and *
 
 Watch the complete demonstration of the templates:
 
-[▶ Watch Project Demo ](./hum.webm)
+<video src="/public/hum.webm" width="400" controls></video>
+
+
+## Images
+![paper-garden](public/1.png)
+![black-friday](public/2.png)
+
 
 ## 🌟 Templates
 
