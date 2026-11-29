@@ -9,7 +9,8 @@ This repository features two original template projects: **ReadingGarden** and *
 
 Watch the complete demonstration of the templates:
 
-<video src="/public/hum.webm" width="400" controls></video>
+[watch demo](public/hum.webm)
+
 
 
 ## Images
